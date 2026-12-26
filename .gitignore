@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Application logs
+/storage/logs/*.log
+
+# User uploads
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.cache
